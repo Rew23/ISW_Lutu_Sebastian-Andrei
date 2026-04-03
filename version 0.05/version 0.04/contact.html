@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>rew</title>
+    <link rel="icon" type="image/x-icon" href="/images/favicon-rew_48_beta.png">
+    <link rel="stylesheet" href="/styling/style.css">
+    <link rel="stylesheet" href="/styling/form.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-group">
+            <h1 class="logo"><a class="logo" href="index.html">rew</a></h1>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            </div>
+            <div class="accntbuttons">
+                <button class="accntbtn" onclick="location.href='/login/login.html'">Sign Up</button>
+                <button class="accntbtn" onclick="location.href='/login/login.html'">Log In</button>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <div class="contactContainer">
+            <form>   
+                <h1>Get in touch</h1>
+                <input type="text" id="firstName" placeholder="Your first name..." class="contactInputs" required>
+                <input type="text" id="lastName" placeholder="Your last name..." class="contactInputs" required>
+                <input type="email" placeholder="example@site.com" class="contactInputs" required>
+                <input type="text" id="mobile" placeholder="0734567890" class="contactInputs">
+                <h4>Subject</h4>
+                <input type="text" placeholder="example" class="contactInputs" required><br>
+                <textarea placeholder="Your message" cols="30" rows="10" class="contactInputs" required></textarea>
+                <button type="submit" id="contactSubmit">Submit<img src="images/arrowButton.png"></button>
+            </form>
+        </div>
+    </main>
+    <hr>
+    <footer>
+        <div class="footerInfo">
+            <p>All rights reserved.</p>
+            <div class="footer-links">
+                <a href="mailto:sebastian.andrei.lutu@gmail.com" class="footer-btn">Email</a>
+                <a href="https://github.com/Rew23" target="_blank" class="footer-btn">Github</a>
+                <a href="https://www.linkedin.com/in/sebastian-andrei-lutu/" target="_blank" class="footer-btn">Linkedin</a>
+            </div>
+        </div>
+    </footer>
+    
+</body>
+</html>
