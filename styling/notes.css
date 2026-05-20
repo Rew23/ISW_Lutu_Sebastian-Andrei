@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,600;1,600&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Notes App */
+.notesApp{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    max-width: 1000px;
+    margin: 40px auto;
+    background: rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+    padding: 25px;
+    height: 70vh;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Sidebar & List */
+.notesSidebar{
+    width: 30%;
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+    padding-right: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+#notesList{
+    list-style: none;
+    margin-top: 15px;
+    overflow-y: auto;
+    flex-grow: 1;
+}
+
+#notesList li{
+    padding: 12px 15px;
+    margin-bottom: 8px;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 6px;
+    cursor: pointer;
+    color: #aaa;
+    overflow: hidden;
+    transition: all 0.2s ease;
+    font-weight: 500;
+}
+
+/* Adăugat stilul pentru notița activă */
+#notesList li.activeNote {
+    background: rgba(225, 156, 48, 0.2);
+    color: #e19c30;
+    border-left: 3px solid #e19c30;
+}
+
+/* Editor Space */
+.notesEditor{
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding-left: 10px;
+}
+
+#noteTitle{
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    color: #e19c30;
+    font-size: 1.8rem;
+    font-weight: 900;
+    padding: 10px 0;
+    outline: none;
+    font-family: 'Roboto', sans-serif;
+}
+
+#noteTitle::placeholder{
+    color: rgba(182, 245, 0, 0.3);
+}
+
+#noteContent{
+    background: transparent;
+    color: #d1d1d1;
+    border: none;
+    font-family: 'Lato', sans-serif;
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 1.6;
+    resize: none;
+    flex-grow: 1;
+    outline: none;
+}
+
+/* Buttons */
+.action-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    align-self: flex-end;
+    width: 100%;
+}
+
+#btnNewNote{
+    width: 100%;
+    height: 40px;
+    font-size: 1.15rem;
+}
+
+#btnSaveNote, #btnDeleteNote{
+    width: 25%;
+    height: 40px;
+    text-transform: uppercase;
+}
+
+#btnNewNote, #btnSaveNote {
+    font-family: 'Roboto', sans-serif;
+    letter-spacing: 1.25px;
+    background-color: #e19c30;
+    color: #fff;
+    border: 1px solid #d69326;
+    padding: 0px 20px;
+    border-radius: 30px;
+    transition: 0.3s;
+    font-weight: bolder;
+}
+
+#btnDeleteNote {
+    font-family: 'Roboto', sans-serif;
+    letter-spacing: 1.25px;
+    background-color: #d9534f;
+    color: #fff;
+    border: 1px solid #c9302c;
+    padding: 0px 20px;
+    border-radius: 30px;
+    transition: 0.3s;
+    font-weight: bolder;
+}
+
+#btnNewNote:hover, #btnSaveNote:hover{
+    background-color: #b37109;
+    border: 1px solid #9b6a1c;
+    color: #e19c30;
+    box-shadow: -4px -4px 5px #8d621d;
+}
+
+#btnDeleteNote:hover {
+    background-color: #c9302c;
+    box-shadow: -4px -4px 5px #7a1815;
+    color: #ffcccc;
+}
